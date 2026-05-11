@@ -1,0 +1,121 @@
+<div class="contact-wrapper">
+    <div class="contact-card">
+
+        <h2 class="title-contact">Hablemos ✨</h2>
+        <p class="subtitle-contact">Cuéntame tu idea o proyecto </p>
+
+        <form action="/enviar-contacto" method="POST" class="form-modern">
+            
+            <div class="input-group-modern">
+                <input type="text" name="nombre" required>
+                <label>Nombre</label>
+            </div>
+
+            <div class="input-group-modern">
+                <input type="email" name="email" required>
+                <label>Correo electrónico</label>
+            </div>
+
+            <div class="input-group-modern">
+                <textarea name="mensaje" rows="4" required></textarea>
+                <label>Mensaje</label>
+            </div>
+
+            <button type="submit" class="btn-modern">
+                Enviar mensajeeee!
+            </button>
+
+        </form>
+
+    </div>
+</div>
+<style>
+body {
+    background: linear-gradient(135deg, #ffe4ec, #f3e5f5);
+    font-family: 'Segoe UI', sans-serif;
+}
+
+.contact-wrapper {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.contact-card {
+    background: white;
+    padding: 50px 40px;
+    border-radius: 25px;
+    max-width: 420px;
+    width: 100%;
+    box-shadow: 0 20px 60px rgba(0,0,0,0.08);
+}
+
+.title-contact {
+    font-size: 2rem;
+    font-weight: 700;
+    color: #111;
+}
+
+.subtitle-contact {
+    color: #777;
+    margin-bottom: 30px;
+}
+
+
+.input-group-modern {
+    position: relative;
+    margin-bottom: 25px;
+}
+
+.input-group-modern input,
+.input-group-modern textarea {
+    width: 100%;
+    border: none;
+    border-bottom: 2px solid #eee;
+    padding: 10px 5px;
+    outline: none;
+    font-size: 1rem;
+    background: transparent;
+}
+
+.input-group-modern label {
+    position: absolute;
+    top: 10px;
+    left: 5px;
+    color: #aaa;
+    font-size: 0.9rem;
+    transition: 0.3s;
+    pointer-events: none;
+}
+
+.input-group-modern input:focus + label,
+.input-group-modern input:valid + label,
+.input-group-modern textarea:focus + label,
+.input-group-modern textarea:valid + label {
+    top: -10px;
+    font-size: 0.75rem;
+    color: #ec407a;
+}
+
+.input-group-modern input:focus,
+.input-group-modern textarea:focus {
+    border-bottom: 2px solid #ec407a;
+}
+.btn-modern {
+    width: 100%;
+    padding: 14px;
+    border: none;
+    border-radius: 12px;
+    background: #111;
+    color: white;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.btn-modern:hover {
+    background: #ec407a;
+    transform: translateY(-2px);
+}
+</style>

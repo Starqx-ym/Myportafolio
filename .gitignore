@@ -1,0 +1,14 @@
+# Ignorar la carpeta de dependencias (es muy pesada)
+node_modules/
+
+# Ignorar archivos de configuración personal y contraseñas
+.env
+
+# Ignorar archivos de registro (logs)
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Ignorar archivos temporales del sistema
+.DS_Store
+Thumbs.db

@@ -1,0 +1,100 @@
+root {
+    --pastel-pink: #ffebee;    
+    --accent-pink: #f48fb1;   
+    --hover-pink: #f06292;     
+    --text-color: #5d4037;    
+    --whatsapp-green: #25d366;
+}
+
+body {
+    background-color: var(--pastel-pink);
+    color: var(--text-color);
+    
+    font-family: 'Quicksand', sans-serif; 
+}
+
+.navbar {
+    background-color: rgba(255, 255, 255, 0.95) !important;
+    border-bottom: 2px solid var(--accent-pink);
+    box-shadow: 0 2px 5px rgba(244, 143, 177, 0.1);
+}
+
+.navbar-brand {
+    color: var(--accent-pink) !important;
+    font-weight: 700;
+}
+
+.nav-link {
+    color: var(--text-color) !important;
+}
+
+.nav-link:hover {
+    color: var(--accent-pink) !important;
+}
+
+.btn-primary {
+    background-color: var(--accent-pink);
+    border-color: var(--accent-pink);
+    color: rgb(239, 193, 239);
+    border-radius: 30px; 
+    padding: 10px 25px;
+    font-weight: 600;
+}
+
+.btn-primary:hover {
+    background-color: var(--hover-pink);
+    border-color: var(--hover-pink);
+}
+
+.btn-outline-light {
+    border-color: var(--accent-pink);
+    color: var(--accent-pink);
+    border-radius: 30px;
+}
+
+.btn-outline-light:hover {
+    background-color: var(--pastel-pink);
+    color: var(--hover-pink);
+    border-color: var(--hover-pink);
+}
+
+.card {
+    background-color: var(--card-bg);
+    border: none;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(244, 143, 177, 0.1); 
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(244, 143, 177, 0.2);
+}
+
+.card-title {
+    color: var(--accent-pink);
+    font-weight: 700;
+}
+
+.tecsup-badge {
+    background-color: var(--tecsup-gold);
+    color: var(--text-color);
+    padding: 8px 18px;
+    border-radius: 20px;
+    font-weight: 600;
+    font-size: 0.9rem;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+/* Iconos con toque de color */
+.fas, .fab {
+    color: var(--accent-pink);
+}
+
+.btn-whatsapp .fab {
+    color: white;
+}
+.form-control:focus {
+    border-color: var(--accent-pink);
+    box-shadow: 0 0 0 0.25rem rgba(244, 143, 177, 0.25);
+}
